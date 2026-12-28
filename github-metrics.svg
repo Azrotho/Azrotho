@@ -43,7 +43,7 @@
                                     <rect class="day" x="150" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
                                     <rect class="day" x="165" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
                                     <rect class="day" x="180" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
-                                    <rect class="day" x="195" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
+                                    <rect class="day" x="195" y="0" width="11" height="11" fill="#9be9a8" rx="2" ry="2"/>
                                 </g>
                             </svg>
                         </div>
@@ -135,7 +135,7 @@
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                                 <path fill-rule="evenodd" d="M10.5 7.75a2.5 2.5 0 11-5 0 2.5 2.5 0 015 0zm1.43.75a4.002 4.002 0 01-7.86 0H.75a.75.75 0 110-1.5h3.32a4.001 4.001 0 017.86 0h3.32a.75.75 0 110 1.5h-3.32z"/>
                             </svg>
-                            1956 Commits
+                            1959 Commits
                         </div>
                         <div class="field">
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
@@ -2278,20 +2278,20 @@
                         <rect x="0" y="0" width="920" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="735.836377804964" height="8" fill="#b07219"/>
-                    <rect mask="url(#languages-bar)" x="735.836377804964" y="0" width="67.40261182148782" height="8" fill="#355570"/>
-                    <rect mask="url(#languages-bar)" x="803.2389896264517" y="0" width="48.3836997871663" height="8" fill="#89e051"/>
-                    <rect mask="url(#languages-bar)" x="851.6226894136181" y="0" width="22.18391262087111" height="8" fill="#3178c6"/>
-                    <rect mask="url(#languages-bar)" x="873.8066020344892" y="0" width="21.202950344388398" height="8" fill="#f34b7d"/>
-                    <rect mask="url(#languages-bar)" x="895.0095523788775" y="0" width="14.219134923162006" height="8" fill="#3572A5"/>
-                    <rect mask="url(#languages-bar)" x="909.2286873020395" y="0" width="4.641743895694726" height="8" fill="#427819"/>
-                    <rect mask="url(#languages-bar)" x="913.8704311977342" y="0" width="1.4116991503410368" height="8" fill="#0000cc"/>
-                    <rect mask="url(#languages-bar)" x="915.2821303480753" y="0" width="1.3495458430393323" height="8" fill="#3c5caa"/>
-                    <rect mask="url(#languages-bar)" x="916.6316761911146" y="0" width="1.1640495383016876" height="8" fill="#00ADD8"/>
-                    <rect mask="url(#languages-bar)" x="917.7957257294164" y="0" width="1.1322501717752342" height="8" fill="#DA3434"/>
-                    <rect mask="url(#languages-bar)" x="918.9279759011916" y="0" width="0.7843843743191835" height="8" fill="#f1e05a"/>
-                    <rect mask="url(#languages-bar)" x="919.7123602755108" y="0" width="0.21295939401049085" height="8" fill="#60AFFE"/>
-                    <rect mask="url(#languages-bar)" x="919.9253196695214" y="0" width="0.07468033047879204" height="8" fill="#555555"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="735.886478168919" height="8" fill="#b07219"/>
+                    <rect mask="url(#languages-bar)" x="735.886478168919" y="0" width="67.40720101479987" height="8" fill="#355570"/>
+                    <rect mask="url(#languages-bar)" x="803.2936791837187" y="0" width="48.38699405344878" height="8" fill="#89e051"/>
+                    <rect mask="url(#languages-bar)" x="851.6806732371675" y="0" width="22.1854230410267" height="8" fill="#3178c6"/>
+                    <rect mask="url(#languages-bar)" x="873.8660962781943" y="0" width="21.14175459399102" height="8" fill="#f34b7d"/>
+                    <rect mask="url(#languages-bar)" x="895.0078508721853" y="0" width="14.220103051208218" height="8" fill="#3572A5"/>
+                    <rect mask="url(#languages-bar)" x="909.2279539233934" y="0" width="4.642059934783815" height="8" fill="#427819"/>
+                    <rect mask="url(#languages-bar)" x="913.8700138581772" y="0" width="1.4117952676890781" height="8" fill="#0000cc"/>
+                    <rect mask="url(#languages-bar)" x="915.2818091258663" y="0" width="1.3496377285996957" height="8" fill="#3c5caa"/>
+                    <rect mask="url(#languages-bar)" x="916.6314468544659" y="0" width="1.1641287941081273" height="8" fill="#00ADD8"/>
+                    <rect mask="url(#languages-bar)" x="917.7955756485742" y="0" width="1.1323272624810015" height="8" fill="#DA3434"/>
+                    <rect mask="url(#languages-bar)" x="918.9279029110551" y="0" width="0.7844377801357746" height="8" fill="#f1e05a"/>
+                    <rect mask="url(#languages-bar)" x="919.7123406911909" y="0" width="0.2129738936240862" height="8" fill="#60AFFE"/>
+                    <rect mask="url(#languages-bar)" x="919.9253145848149" y="0" width="0.07468541518491711" height="8" fill="#555555"/>
                 </svg>
                 <div class="row fill-width">
                     <section>
@@ -2303,7 +2303,7 @@
                                 Java
                             </div>
                             <small>
-                                <div>79.98%</div>
+                                <div>79.99%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -2468,7 +2468,7 @@
                 <div class="row">
                     <section class="largeable-column-fields">
                         <div class="field" style="padding-left: 31px">
-                            <b style="color: #BAC200">Your fortune: Average Luck</b>
+                            <b style="color: #43FD3B">Your fortune: Good news will come to you by mail</b>
                         </div>
                     </section>
                 </div>
